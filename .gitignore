@@ -1,0 +1,35 @@
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+vendor/
+
+# Editor directories and files
+.idea
+.vscode
+*.swp
+*.swo
+.DS_Store 
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Cache
+.cache/ 
+__pycache__/
+.venv/
+
+chat_backup.js
+
+database.sql

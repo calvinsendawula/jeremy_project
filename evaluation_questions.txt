@@ -1,0 +1,97 @@
+# NutriGuide Project Evaluation Questions
+
+## Vector Embedding Implementation
+
+1. Explain the purpose of using vector embeddings in your NutriGuide application. How do they enhance the functionality compared to a regular Gemini chatbot?
+
+2. Walk me through the implementation of the `getGeminiEmbedding()` function in backend.php. What API endpoint does it use, and what are the key parameters required?
+
+3. What considerations did you make regarding token limits when generating embeddings? How did you handle text that exceeds the maximum allowed length?
+
+4. How did you decide on the dimensionality of your vector embeddings? Did you experiment with different embedding models before selecting the final one?
+
+5. What challenges did you encounter when implementing vector embeddings, and how did you resolve them?
+
+## Qdrant Vector Database Integration
+
+6. Explain the architecture of your Qdrant integration. How does your application connect to and query the Qdrant vector database?
+
+7. Walk me through the `searchKnowledgeBase()` function. What steps does it take to search for relevant nutrition information?
+
+8. How did you structure your nutrition knowledge data within Qdrant? What fields are stored in the payload, and why did you choose this structure?
+
+9. Explain the search parameters you're using in your Qdrant queries. How did you determine the appropriate values for `topK` and other search parameters?
+
+10. What error handling mechanisms did you implement for Qdrant queries? How does your application handle cases where Qdrant is unavailable or returns errors?
+
+11. How did you populate the Qdrant database with nutrition knowledge? Describe the process of creating and maintaining your vector database.
+
+## Gemini AI Integration
+
+12. Explain how you've customized the interaction with Gemini to make it a specialized nutrition assistant rather than a general chatbot.
+
+13. Walk me through the system prompt design in `gemini-proxy.php`. What specific instructions have you included to guide Gemini's responses?
+
+14. How does your application handle context management when interacting with Gemini? How do you maintain conversation continuity?
+
+15. What temperature and other generation parameters did you select for Gemini, and why? How do these choices impact the quality of nutrition advice?
+
+16. How does the `synthesizeAnswer()` function combine Qdrant search results with Gemini to produce nutrition-specific responses?
+
+## Architectural Decisions
+
+17. Explain the overall system architecture of NutriGuide. How do the various components (frontend, backend, Gemini API, Qdrant) interact with each other?
+
+18. What motivated your decision to use a vector database alongside Gemini rather than relying solely on Gemini's built-in knowledge?
+
+19. How does your application handle authentication and session management? How do these mechanisms protect user data?
+
+20. Explain your database schema design. How do the tables for users, conversations, and messages support the application's functionality?
+
+21. How did you approach error handling and logging throughout the application? How does this help with debugging and maintaining the system?
+
+## Performance and Optimization
+
+22. What optimizations did you implement to ensure efficient vector searches? How did you measure and improve search performance?
+
+23. How does your application handle rate limiting for both Gemini API and Qdrant API calls? What measures did you take to prevent exceeding quotas?
+
+24. Explain your approach to managing token usage when interacting with Gemini. How do you balance comprehensive responses with token efficiency?
+
+25. What caching mechanisms, if any, did you implement to reduce API calls and improve response times?
+
+## Unique Features and Differentiation
+
+26. What specific features make NutriGuide different from a standard Gemini chatbot implementation? How do these features enhance the user experience?
+
+27. How does your vector database integration provide nutrition expertise that wouldn't be available in a standard Gemini implementation?
+
+28. Describe how you've implemented citation handling in nutrition responses. Why is this important for a nutrition assistant?
+
+29. How does the conversation summary feature work? What role does it play in managing long-term user interactions?
+
+30. What future enhancements would you prioritize to further differentiate NutriGuide from general-purpose chatbots?
+
+## Technical Implementation Details
+
+31. Explain how you've structured the JavaScript modules in your application. What design patterns did you employ?
+
+32. How did you implement the real-time message handling in the frontend? What challenges did you face with asynchronous operations?
+
+33. Walk me through the debugging tools you've included in the application. How do these help with troubleshooting?
+
+34. How did you approach responsive design in your application? What considerations did you make for mobile users?
+
+35. Explain your approach to security in the application, particularly regarding API key management and protection against common web vulnerabilities.
+
+## Project Development Process
+
+36. What was your development workflow for this project? How did you test and validate each component?
+
+37. How did you research and select the appropriate nutrition information to include in your knowledge base?
+
+38. What were the most challenging aspects of implementing this project, and how did you overcome them?
+
+39. If you were to rebuild this application from scratch, what would you do differently and why?
+
+40. How would you scale this application to handle thousands of concurrent users? What architectural changes would be necessary? 
